@@ -1,0 +1,7 @@
+*.py[cod]
+build/
+bin/
+data/*.txt
+data/keyframe
+*~
+*.DS_Store
