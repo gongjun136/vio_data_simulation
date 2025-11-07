@@ -41,6 +41,21 @@ include_directories(
 
 list(APPEND LINK_LIBS ${OpenCV_LIBS} ${Sophus_LIBRARIES})
 
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  find_package(catkin REQUIRED COMPONENTS roscpp rospy std_msgs rosbag)
+  include_directories(${catkin_INCLUDE_DIRS} src)
+  add_executable(
+    data_gen_rosbag
+    main/gener_alldata_rosbag.cc
+    src/param.h
+    src/param.cpp
+    src/utilities.h
+    src/utilities.cpp
+    src/imu.h
+    src/imu.cpp)
+  target_link_libraries(data_gen_rosbag ${LINK_LIBS} ${catkin_LIBRARIES})
+endif()
+
 add_executable(
   data_gen
   main/gener_alldata.cpp

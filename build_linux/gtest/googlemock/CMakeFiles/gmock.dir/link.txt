@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC  -std=c++11  -shared -Wl,-soname,libgmock.so -o ../lib/libgmock.so CMakeFiles/gmock.dir/src/gmock-all.cc.o  -Wl,-rpath,/mnt/f/code/vio_data_simulation-master/build_linux/gtest/lib ../lib/libgtest.so -lpthread 

@@ -3,5 +3,6 @@ build/
 bin/
 data/*.txt
 data/keyframe
+data/*.bag
 *~
 *.DS_Store
