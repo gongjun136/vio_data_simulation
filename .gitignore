@@ -4,5 +4,6 @@ bin/
 data/*.txt
 data/keyframe
 data/*.bag
+data/build_linux
 *~
 *.DS_Store
